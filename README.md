@@ -1,6 +1,6 @@
 # 🛡️ ChurnGuard AI — Customer Churn Prediction & Retention Optimizer
 
-**Live Dashboard:** [YOUR_LIVE_APP_URL]
+**Live Dashboard:** https://churnguard-yokesh.streamlit.app/
 
 ChurnGuard AI is an end-to-end machine learning web application that predicts customer churn probability, estimates likely churn windows, explains individual risk factors using SHAP, and optimizes retention budgets.
 
