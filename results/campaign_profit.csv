@@ -1,0 +1,4 @@
+Budget ($),Random targeting,Risk-only (XGBoost),Risk-only (ChurnGuard-Net),Value-aware (ChurnGuard AI)
+2000,774.0,6429.0,5420.0,6631.0
+5000,1871.0,15292.0,14516.0,12867.0
+10000,3318.0,24687.0,25028.0,26699.0

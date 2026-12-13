@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1,ROC-AUC,Threshold,C-index
+ChurnGuard-Net,0.7473,0.5178,0.7005,0.5955,0.8174,0.5,0.8586
